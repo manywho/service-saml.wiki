@@ -5,7 +5,8 @@
 ### Create a SSO application inside Azure AD with support for SAML
 
 ### Copy the "User access URL" 
-(e.g. https://myapps.microsoft.com/signin/Name_of_the_app/xxxxx)
+
+e.g. https://myapps.microsoft.com/signin/Name_of_the_app/xxxxx
 
 ### Create and download a raw certificate for that application
 

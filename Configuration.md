@@ -6,7 +6,7 @@ When installing the Service, you should use the following settings:
 
 **Connection Uri**
 
-`https://services.manywho.com/api/saml/1`
+`https://services-staging.manywho.com/api/saml/1`
 
 
 **Configuration Values**

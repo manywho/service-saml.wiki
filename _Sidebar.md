@@ -10,4 +10,4 @@ Service Name
 - [[Types]]
 - [[Actions]]
 - [[Code]]
-- [[How Tos |HowTos]]
+- [[How Tos (Azure AD) |HowTos]]

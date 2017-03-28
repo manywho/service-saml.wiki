@@ -2,13 +2,13 @@
 
 ## How to Configure Azure AD to work with ManyWho SSO using SAML
 
-* Create a SSO application inside Azure AD with support for SAML
+### Create a SSO application inside Azure AD with support for SAML
 
-* Copy the "User access URL" (e.g. https://myapps.microsoft.com/signin/Name_of_the_app/xxxxx)
+### Copy the "User access URL" (e.g. https://myapps.microsoft.com/signin/Name_of_the_app/xxxxx)
 
-* Create and download a raw certificate for that application
+### Create and download a raw certificate for that application
 
-* Add ManyWho claims to the SAML assertion
+### Add ManyWho claims to the SAML assertion
 
 in the Single sign-on section include this new claims (you need to check "View and edit all other user attributes")
 
@@ -16,7 +16,7 @@ in the Single sign-on section include this new claims (you need to check "View a
 * http://manywho.com/saml/firstname user.givenname
 * http://manywho.com/saml/lastname user.surname
  
-* Install the service
+### Install the service
 
 in the **Login URL** past the "User access URL"
 in the **SAMLRequest** copy this request:
@@ -30,7 +30,7 @@ in the **SAMLRequest** copy this request:
 create an empty Value for the **Certificate**
 
 
-* Modify the service
+### Modify the service
 
 We need to do some modification using the ManyWho Api
 

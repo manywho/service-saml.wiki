@@ -15,7 +15,6 @@ Name | Type | Required | Description
 ---- | ---- | :------: | -----------
 Certificate | Encrypted | ✔ | Certificate (it will be used to verify the signature of the saml assertion).
 Login URL | String | ✔ | Url where the user will be redirected to do log in.
-Login URL | String | ✔ | Url where the user will be redirected to do log in.
 SAMLRequest| String | ✔ | samlp AuthnRequest.
 
 Example of SAMLRequest

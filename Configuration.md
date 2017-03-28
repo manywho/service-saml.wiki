@@ -31,6 +31,6 @@ The CURRENT_TIMESTAMP will be translate to the current timestamp of the server.
 
 It should provide an assertion with the follow claims:
 
-http://manywho.com/saml/emailaddress
-http://manywho.com/saml/firstname
-http://manywho.com/saml/lastname
+* http://manywho.com/saml/emailaddress
+* http://manywho.com/saml/firstname
+* http://manywho.com/saml/lastname

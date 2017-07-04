@@ -14,23 +14,19 @@ When installing the Service, you should use the following settings:
 Name | Type | Required | Description
 ---- | ---- | :------: | -----------
 Certificate | Encrypted | ✔ | Certificate (it will be used to verify the signature of the saml assertion).
-Login URL | String | ✔ | Url where the user will be redirected to do log in.
-SAMLRequest| String | ✔ | samlp AuthnRequest.
-
-Example of SAMLRequest
-
-```xml
-<samlp:AuthnRequest xmlns="urn:oasis:names:tc:SAML:2.0:metadata" ID="idmanywho" "Version="2.0" IssueInstant="CURRENT_TIMESTAMP" xmlns: samlp="urn:oasis:names:tc:SAML:2.0:protocol">
-    <Issuer xmlns="urn:oasis:names:tc:SAML:2.0:assertion">https://flow.manywho.com/api/run/1/saml</Issuer> 
-</samlp:AuthnRequest>
-```
-
-The CURRENT_TIMESTAMP will be translate to the current timestamp of the server.
+Login URL | String | ✔ | Url where the user will be redirected to do log in. (e.g. https://your_user_name.eu.auth0.com/samlp/avMOCgvc).
+Assertion Consumer Service (URL)| String | ✔ | https://flow.manywho.com/api/run/1/saml
+Identifier of the IdP entity (URI) | String | ✔ | Issuer in uri format (e.g. auth0.your_user_name.com)
+No XML Validation | Boolean | ✔ | It need to be activated when a non valid XML assertion is sent. 
+Debug | Boolean | ✔ | If true it will show more descriptive errors, be sure to use it only during building time.
+Supported Users | String | ✔ | List of supported users each user have {friendly name},{id in the Identity Provider}; (e.g Paul,auth0|12345;Peter,auth0|1234)
+Supported Groups | String | ✔ | List of supported groups (e.g. admin;user)
 
 **The SAML Id Provider**
 
-It should provide an assertion with the follow claims:
+It should provide an assertion with the follow claims attributes:
 
-* http://manywho.com/saml/emailaddress
-* http://manywho.com/saml/firstname
-* http://manywho.com/saml/lastname
+* http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name
+* http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname
+* http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress
+* http://schemas.microsoft.com/ws/2008/06/identity/claims/groups

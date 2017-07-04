@@ -14,22 +14,32 @@ e.g. https://myapps.microsoft.com/signin/Name_of_the_app/xxxxx
 
 in the Single sign-on section include this new claims (you need to check "View and edit all other user attributes")
 
-* http://manywho.com/saml/emailaddress user.mail
-* http://manywho.com/saml/firstname user.givenname
-* http://manywho.com/saml/lastname user.surname
+* http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name
+* http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname
+* http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress
+* http://schemas.microsoft.com/ws/2008/06/identity/claims/groups
  
 ### Install the service
 
 in the **Login URL** past the "User access URL"
-in the **SAMLRequest** copy this request:
+E.g. https://login.microsoftonline.com/8d2c032c-4d13-49fd-851e-78863212345/saml2
 
-```xml
-<samlp:AuthnRequest xmlns="urn:oasis:names:tc:SAML:2.0:metadata" ID="idmanywho" "Version="2.0" IssueInstant="CURRENT_TIMESTAMP" xmlns: samlp="urn:oasis:names:tc:SAML:2.0:protocol">
-    <Issuer xmlns="urn:oasis:names:tc:SAML:2.0:assertion">https://flow.manywho.com/api/run/1/saml</Issuer> 
-</samlp:AuthnRequest>
-```
+**Certificate** create a Encrypted value (leave it empty for now):
 
-create an empty Value for the **Certificate**
+**Assertion Consumer Service (URL)** should be https://flow.manywho.com/api/run/1/saml
+
+**Identifier of the IdP entity (URI)** should be what you have choosen at the Azure e.g. manywho.myapp.identifier
+
+**Identifier of the SP entity (URI)** https://flow.manywho.com/api/run/1/saml
+
+**No XML Validation** should be false
+
+**Debug** should be false (can be set to true if debug is needed, but it should be always false at production)
+
+**Supported Users** leave it empty. In case you want to use this functionality, azure use the email to authenticate (e.g. username1,user@domain.com;username2,user2@domain.com)
+
+**Supported Groups** leave it empty. In case you want to use this functionality remember to populate in azure the attribute http://schemas.microsoft.com/ws/2008/06/identity/claims/groups
+
 
 
 ### Modify the service

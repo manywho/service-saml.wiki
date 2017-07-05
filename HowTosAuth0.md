@@ -23,7 +23,7 @@ These changes are needed:
 #### Addons
 
 * select SAML2 Web APP
-* from the tab settings. In Application Callback URL copy and paste this url https://flow.manywho.com/api/run/1/saml
+* from the tab settings. In Application Callback URL copy and paste this url https://staging.manywho.com/api/run/1/saml
 * click save
 * from the tab usage. copy  Identity Provider Login URL
 * close
@@ -37,7 +37,7 @@ That is all what you need to do in Auth0
 ### Create a new service at ManyWho
 
 * Type a name (e.g. Auth0 SAML Service)
-* paste in the url https://services.manywho.com/api/saml/1
+* paste in the url https://services-staging.manywho.com/api/saml/1
 * click continue
 
 
@@ -46,7 +46,7 @@ E.g. https://your_user.eu.auth0.com/samlp/diIaEInPnP37Sf123456
 
 **Certificate** create a Encrypted value (leave it empty for now):
 
-**Assertion Consumer Service (URL)** should be https://flow.manywho.com/api/run/1/saml
+**Assertion Consumer Service (URL)** should be https://staging.manywho.com/api/run/1/saml
 
 **Identifier of the IdP entity (URI)** should be what you have choosen at the Azure e.g. manywho.myapp.identifier
 
@@ -76,4 +76,4 @@ Something similar, but this time with the certificate value
 2. execute GET api/draw/1/element/value/{id of the value} and copy the response
 3. paste in the body the response from the last api call, but replace ``"__ENCRYPTED__"`` for the content of the row certificate and execute POST api/draw/1/element/value 
 
-After this point you will be able to protect a flow using Azure AD with a SAML app.
+After this point you will be able to protect a flow using Auth0 with a SAML app.

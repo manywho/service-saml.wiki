@@ -19,8 +19,8 @@ Assertion Consumer Service (URL)| String | ✔ | https://flow.manywho.com/api/ru
 Identifier of the IdP entity (URI) | String | ✔ | Issuer in uri format (e.g. auth0.your_user_name.com)
 No XML Validation | Boolean | ✔ | It need to be activated when a non valid XML assertion is sent. 
 Debug | Boolean | ✔ | If true it will show more descriptive errors, be sure to use it only during building time.
-Supported Users | String | ✔ | List of supported users each user have {friendly name},{id in the Identity Provider}; (e.g Paul,auth0|12345;Peter,auth0|1234)
-Supported Groups | String | ✔ | List of supported groups (e.g. admin;user)
+Supported Users | String | ✘ | List of supported users each user have {friendly name},{id in the Identity Provider}; (e.g Paul,auth0|12345;Peter,auth0|1234)
+Supported Groups | String | ✘ | List of supported groups (e.g. admin;user)
 
 **The SAML Id Provider**
 

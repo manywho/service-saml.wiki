@@ -11,3 +11,4 @@ Service Name
 - [[Actions]]
 - [[Code]]
 - [[How Tos (Azure AD) |HowTos]]
+- [[How Tos (Auth0) |HowTosAuth0]]

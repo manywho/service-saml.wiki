@@ -54,6 +54,6 @@ Something similar, but this time with the certificate value
 
 1. find the value with this command GET api/draw/1/element/value?filter= and copy the id of the Certificate value
 2. execute GET api/draw/1/element/value/{id of the value} and copy the response
-3. paste in the body the response from the last api call, but replace "__ENCRYPTED__" for the content of the row certificate and execute POST api/draw/1/element/value 
+3. paste in the body the response from the last api call, but replace ``"__ENCRYPTED__"`` for the content of the row certificate and execute POST api/draw/1/element/value 
 
 After this point you will be able to protect a flow using Azure AD with a SAML app.

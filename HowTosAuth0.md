@@ -15,7 +15,7 @@ Now is needed to configure settings, addons and connections.
 These changes are needed:
 
 * Token Endpoint Authentication Method to Basic
-* Allowed Callback URLs https://staging.manywho.com/api/run/1/saml
+* Allowed Callback URLs https://flow.manywho.com/api/run/1/saml
 * Activate Use Auth0 instead of the IdP to do Single Sign On
 * in advanced settings download the certificate
 * click in save
@@ -23,7 +23,7 @@ These changes are needed:
 #### Addons
 
 * select SAML2 Web APP
-* from the tab settings. In Application Callback URL copy and paste this url https://staging.manywho.com/api/run/1/saml
+* from the tab settings. In Application Callback URL copy and paste this url https://flow.manywho.com/api/run/1/saml
 * click save
 * from the tab usage. copy  Identity Provider Login URL
 * close
@@ -46,7 +46,7 @@ E.g. https://your_user.eu.auth0.com/samlp/diIaEInPnP37Sf123456
 
 **Certificate** create a Encrypted value (leave it empty for now):
 
-**Assertion Consumer Service (URL)** should be https://staging.manywho.com/api/run/1/saml
+**Assertion Consumer Service (URL)** should be https://flow.manywho.com/api/run/1/saml
 
 **Identifier of the IdP entity (URI)** should be what you have choosen at the Azure e.g. manywho.myapp.identifier
 

@@ -1,8 +1,11 @@
 > [Wiki](Home) ▸ **How Tos**
+
+
 >Even though it is still possible to connect with Azure using this SAML service, we recommend you use the specific Azure Service which uses OAuth2.
 > This documentation is no longer maintained and will be eventually removed.
 
 > You can find more information about the Azure service in the [Boomi Flow Documentation](https://docs.manywho.com/)
+
 
 ## How to Configure Azure AD to work with ManyWho SSO using SAML
 
